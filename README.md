@@ -38,6 +38,18 @@ with ingestion metadata, and every downstream layer derives from it.
 
 ---
 
+## Testing
+
+Run the focused pytest suite from the project root:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python -B -m pytest -p no:cacheprovider
+```
+
+The suite uses stubbed HTTP transports and in-memory payloads, so it does not call NASA EONET or require Spark. `pipeline/event_mapping.py` keeps payload mapping separate from SDP I/O so those rules can be tested directly.
+
+---
+
 ## Discoveries (EONET + Spark)
 
 * EONET v2.1 limit=0 returns **zero** events (not "no limit") — the client omits the parameter instead.

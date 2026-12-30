@@ -1,0 +1,9 @@
+API_KEY = "RBWMKhkkdFpBqdrCBMJFjPR9MmqB7zNbWtWW6GRN"
+
+BASE_URL = "https://eonet.gsfc.nasa.gov/api/v2.1"
+
+RAW_CAT_TABLE = "bronze_cat"
+
+RAW_SRC_TABLE = "bronze_sources"
+
+RAW_EVENTS_TABLE = "bronze_events"
